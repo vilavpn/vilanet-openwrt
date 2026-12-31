@@ -242,7 +242,7 @@ diagnose a `logread -f | grep vilanet` trace — it will reach for the correct
 - **VilaNet CLI** — Linux, macOS, Windows headless client:
   <https://github.com/vilavpn/vilanet-cli>
 - **VilaNet desktop and mobile apps** — iOS, Android, macOS, Windows GUIs:
-  <https://vilavpn.com/download>
+  <https://vilavpn.com/apps.php>
 
 ---
 
